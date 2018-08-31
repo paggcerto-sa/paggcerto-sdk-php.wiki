@@ -1,4 +1,4 @@
-BEM-VINDO!
+**Bem-vindo ao SDK PHP da Paggcerto**
 
 Apresentamos a você o SDK PHP que apresenta as inovações de meios de pagamentos da PAGGCERTO.
 
