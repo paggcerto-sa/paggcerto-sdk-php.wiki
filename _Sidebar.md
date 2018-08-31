@@ -1,4 +1,4 @@
 **Introdução**
 * [[Requisições]]
 * [[Instalação]]
-* [[[Configurando a instalação]]]
+* [[Configurando a instalação]]
