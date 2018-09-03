@@ -4,7 +4,7 @@ Nesta consulta são retornados todos os tipos de empresa.
 try {
     $businessTypes = $paggcerto->businessType()->getRequest();
 
-    print_r($businessTypes)
+    print_r($businessTypes);
 } catch (Exception $e) {
     printf($e->toString());
 }
