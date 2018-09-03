@@ -6,3 +6,4 @@
 **Conta do Titular**
 * [[Criar conta]]
 * [[Configurar conta]]
+* [[Obter configurações da conta]]
