@@ -5,3 +5,4 @@
 
 **Conta do Titular**
 * [[Criar conta]]
+* [[Configurar conta]]
