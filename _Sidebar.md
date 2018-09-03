@@ -7,3 +7,10 @@
 * [[Criar conta]]
 * [[Configurar conta]]
 * [[Obter configurações da conta]]
+
+**Métodos complementares**
+* [[Consultar tipos de empresa]]
+* [[Consultar cidades]]
+* [[Consultar bancos]]
+* [[Consultar ramo de atividade]]
+* [[Consultar medias de marketing]]
