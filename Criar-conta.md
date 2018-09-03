@@ -1,6 +1,6 @@
 Este método é utilizado para o cadastro da conta do titular. Após a finalização deste cadastro, deve ser realizada a autenticação do titular da conta.
-```
-try{
+```php
+try {
     $holder = $paggcerto->account()
         ->setHolderFullName("Mariana Fulano de Tal")
         ->setHolderBirthDate("1995-01-18")
