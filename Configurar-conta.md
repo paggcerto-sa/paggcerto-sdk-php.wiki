@@ -4,7 +4,7 @@ Com a configuração da conta podem ser alteradas as seguintes informações:
 - Endereço;
 - Escoher o dia para repasse: 2 ou 32 dias;
 
-```
+```php
 try {
     $presetsHolder = $paggcerto->account()
         ->setUserPassword("12345678")
