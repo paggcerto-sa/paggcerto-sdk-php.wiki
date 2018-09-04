@@ -1,19 +1,27 @@
 #### Sem filtros
 
 ```php
-$list = $paggcerto->role()
-    ->rolesList();
+try {
+    $list = $paggcerto->role()
+        ->rolesList();
 
-print_r($list);
+    print_r($list);
+} catch (Exception $e) {
+    printf($e->toString());
+}
 ```
 
 #### Com filtros
 
 ```php
-$listWithFilters = $paggcerto->role()
-    ->setLength(2)
-    ->setIndex(2)
-    ->rolesList();
+try {
+    $listWithFilters = $paggcerto->role()
+        ->setLength(2)
+        ->setIndex(2)
+        ->rolesList();
 
-print_r($listWithFilters);
+    print_r($listWithFilters);
+} catch (Exception $e) {
+    printf($e->toString());
+}
 ```
