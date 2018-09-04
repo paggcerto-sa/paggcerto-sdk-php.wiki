@@ -14,3 +14,11 @@
 * [[Consultar bancos]]
 * [[Consultar ramo de atividade]]
 * [[Consultar medias de marketing]]
+
+**Gerenciamento dos perfis de usuários**
+* [[Cadastrar perfil]]
+* [[Atualizar perfil]]
+* [[Listar perfil]]
+* [[Desativar perfil]]
+* [[Ativar perfil]]
+* [[Remover perfil]]
