@@ -1,6 +1,7 @@
 Para atualizar o perfil é necessário informado o identificador  único `roleId` do perfil desejado.
 
 ```php
+try {
 $updatedRole = $paggcerto->role()
     ->setName("Admin Update Test")
     ->setActive(true)
@@ -8,4 +9,8 @@ $updatedRole = $paggcerto->role()
     ->updateRole();
 
 print_r($updatedRole);
+} catch (Exception $e) {
+    printf($e->toString());
+}
 ```
+
