@@ -22,3 +22,7 @@
 * [[Desativar perfil]]
 * [[Ativar perfil]]
 * [[Remover perfil]]
+
+**Permissões dos perfis**
+* [[Conceder permissão]]
+* [[Revogar permissão]]
