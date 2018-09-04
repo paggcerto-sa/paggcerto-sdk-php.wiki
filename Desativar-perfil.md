@@ -1,9 +1,9 @@
-Este método é utilizado quando se deseja buscar um perfil específico, para isso o `roleId` do perfil deve ser informado. 
+O `roleId` deve ser informado para desativar o perfil. 
 
 ```php
-$search = $paggcerto->role()
+ $deactivate = $paggcerto->role()
     ->setRoleId("a0b1")
-    ->searchRole();
+    ->deactivateRole();
 
-print_r($search);
+print_r($deactivate);
 ```
