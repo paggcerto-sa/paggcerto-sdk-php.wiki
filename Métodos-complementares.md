@@ -1,0 +1,1 @@
+São métodos de consulta, que apresentam informações complementares para a criação da [[Conta titular]]. Para acessar estes métodos não precisam estar [[Autenticado]].
