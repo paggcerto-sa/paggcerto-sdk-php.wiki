@@ -1,4 +1,4 @@
-Os métodos de consulta a seguir apresentam informações complementares para a criação da [[Conta titular]]. Para acessar estes métodos os usuário podem estar [[Sem autenticação]].
+Os métodos de consulta a seguir apresentam informações complementares para [[Criar conta]] do titular. Para acessar estes métodos os usuário podem estar [[Sem autenticação]].
 
 Nesta consulta são retornados todos os tipos de empresa.
 
