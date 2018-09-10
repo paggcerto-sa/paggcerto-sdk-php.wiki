@@ -15,6 +15,11 @@
 * [[Consultar ramo de atividade]]
 * [[Consultar medias de marketing]]
 
+**Autenticação**
+* [[Autenticar com credenciais]]
+* [[Autenticar com hash]]
+* [[Sem autenticação]]
+
 **Gerenciamento dos perfis de usuários**
 * [[Cadastrar perfil]]
 * [[Atualizar perfil]]
