@@ -31,3 +31,6 @@
 **Permissões dos perfis**
 * [[Conceder permissão]]
 * [[Revogar permissão]]
+
+**Gerenciamento dos usuários**
+* [[Cadastrar usuário]]
