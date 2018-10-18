@@ -1,4 +1,4 @@
-A seguir serão apresentados todos os métodos com funcionalidades para o gerenciamento dos usuários. Os usuários são pessoas que realizam operações em uma conta com a permissão do titular, é necessário que o usuário esteja associado a um perfil. Os usuários recém-criados receberão por e-mail o _hash_ de autenticação, que será utilizado no método [autenticar com Hash](Autenticar-com-hash).
+A seguir serão apresentados todos os métodos com funcionalidades para o gerenciamento dos usuários. Os usuários são pessoas que realizam operações em uma conta com a permissão do titular, é necessário que o usuário esteja associado a um perfil. Os usuários recém-criados receberão por e-mail o _hash_ de autenticação, que será utilizado no método [[Autenticar com Hash]].
 
 ```php    
 try {
