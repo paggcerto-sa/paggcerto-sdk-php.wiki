@@ -1,4 +1,4 @@
-Para atualizar o perfil é necessário informado o identificador  único `roleId` do perfil desejado.
+Para atualizar o perfil é necessário informar o identificador  único `roleId` do perfil desejado.
 
 ```php
 try {
