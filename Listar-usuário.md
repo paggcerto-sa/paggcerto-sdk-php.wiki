@@ -13,6 +13,7 @@ print_r($list);
 } catch (Exception $e) {
     printf($e->toString());
 }
+```
 
 **Com filtros**
 
