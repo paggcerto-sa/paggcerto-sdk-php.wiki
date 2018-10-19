@@ -24,6 +24,7 @@
 * [[Cadastrar perfil]]
 * [[Atualizar perfil]]
 * [[Listar perfil]]
+* [[Pesquisar perfil]]
 * [[Desativar perfil]]
 * [[Ativar perfil]]
 * [[Remover perfil]]
