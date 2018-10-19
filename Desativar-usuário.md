@@ -8,6 +8,7 @@ try {
     ->setId("d2e2")
     ->deactivateUser();
 
-print_r($deactivate);} catch (Exception $e) {
+print_r($deactivate);
+} catch (Exception $e) {
     printf($e->toString());
 }
