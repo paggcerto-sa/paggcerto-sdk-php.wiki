@@ -2,11 +2,11 @@ O titular da conta pode configurar perfis de usuários para que outras pessoas p
 
 ```php
 try {
-    $createdRole = $paggcerto->role()
-        ->setName("Administrador")
-        ->createRole();
+$createdRole = $paggcerto->role()
+    ->setName("Administrador")
+    ->createRole();
 
-    print_r($createdRole);
+print_r($createdRole);
 } catch (Exception $e) {
     printf($e->toString());
 }
