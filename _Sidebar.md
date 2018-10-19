@@ -38,3 +38,5 @@
 * [[Atualizar usuário]]
 * [[Listar usuário]]
 * [[Pesquisar usuário]]
+* [[Desativar usuário]]
+* [[Ativar usuário]]
