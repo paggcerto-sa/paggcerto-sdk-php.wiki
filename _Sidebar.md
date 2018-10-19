@@ -35,3 +35,5 @@
 **Gerenciamento dos usuários**
 * [[Cadastrar usuário]]
 * [[Atualizar usuário]]
+* [[Listar usuário]]
+* [[Pesquisar usuário]]
