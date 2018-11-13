@@ -40,3 +40,7 @@
 * [[Pesquisar usuário]]
 * [[Desativar usuário]]
 * [[Ativar usuário]]
+
+**Pagamentos com cartão**
+* [[Consultar bandeiras]]
+* [[Simular pagamento]]
