@@ -44,3 +44,4 @@
 **Pagamentos com cartão**
 * [[Consultar bandeiras]]
 * [[Simular pagamento]]
+* [[Efetuar pagamento com cartão]]
