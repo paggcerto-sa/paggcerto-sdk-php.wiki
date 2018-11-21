@@ -45,3 +45,4 @@
 * [[Consultar bandeiras]]
 * [[Simular pagamento]]
 * [[Efetuar pagamento com cartão]]
+* [[Enviar comprovante]]
