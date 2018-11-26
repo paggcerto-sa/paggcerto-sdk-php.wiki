@@ -45,6 +45,7 @@
 * [[Consultar bandeiras]]
 * [[Simular pagamento]]
 * [[Efetuar pagamento com cartão]]
+* [[Continuar pagamento]]
 * [[Enviar comprovante]]
 
 **Cancelamento**
