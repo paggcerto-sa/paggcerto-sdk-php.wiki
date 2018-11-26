@@ -50,3 +50,4 @@
 
 **Cancelamento**
 * [[Cancelar pagamento]]
+* [[Cancelar transação do cartão]]
