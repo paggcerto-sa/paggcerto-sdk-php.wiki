@@ -46,3 +46,6 @@
 * [[Simular pagamento]]
 * [[Efetuar pagamento com cartão]]
 * [[Enviar comprovante]]
+
+**Cancelamento**
+* [[Cancelar pagamento]]
