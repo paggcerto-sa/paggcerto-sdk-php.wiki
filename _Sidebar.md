@@ -48,6 +48,10 @@
 * [[Efetuar pagamento com cartão]]
 * [[Continuar pagamento]]
 * [[Enviar comprovante]]
+* [[Pagamento com boleto]]
+
+**Conclusão do pagamento**
+* [[Finalizar pagamento]]
 
 **Cancelamento**
 * [[Cancelar pagamento]]
