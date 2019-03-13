@@ -1,6 +1,6 @@
 O objetivo desse método é permitir a captura manual de um pagamento em duas etapas:
 
-- O campo **isAuthorizedSale** do método [Pagamento com pré-captura](#pagamento-com-pré-captura) deve ser igual a **true**.
+- O campo **isAuthorizedSale** do método [[Pagamento com pré-captura]] deve ser igual a **true**.
 - Utilizar esse método para a captura efetiva do pagamento.
 
 **Somente o titular possui acesso a esse método.**
