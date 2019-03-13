@@ -46,7 +46,9 @@
 * [[Consultar bandeiras]]
 * [[Simular pagamento]]
 * [[Efetuar pagamento com cartão]]
+* [[Pagamento com pré-captura]]
 * [[Continuar pagamento]]
+* [[Capturar Pagamento]]
 * [[Enviar comprovante]]
 * [[Pagamento com boleto]]
 
@@ -57,3 +59,6 @@
 * [[Cancelar pagamento]]
 * [[Cancelar transação do cartão]]
 * [[Cancelar boleto]]
+
+**Relatórios**
+* [[Detalhes do pagamento]]
