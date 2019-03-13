@@ -48,7 +48,7 @@
 * [[Efetuar pagamento com cartão]]
 * [[Pagamento com pré-captura]]
 * [[Continuar pagamento]]
-* [[Capturar Pagamento]]
+* [[Capturar pagamento]]
 * [[Enviar comprovante]]
 * [[Pagamento com boleto]]
 
